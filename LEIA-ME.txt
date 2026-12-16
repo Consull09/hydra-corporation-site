@@ -1,0 +1,17 @@
+HYDRA CORPORATION — SITE ORGANIZADO
+
+ARQUIVOS
+- index.html: estrutura e conteúdo da página.
+- style.css: estilos visuais (cores, fontes, layout e responsividade).
+- script.js: animações de entrada ao rolar a página.
+- assets/hydra-logo.png: logo extraída do HTML original.
+
+COMO ABRIR NO VS CODE
+1. Extraia a pasta hydra_site do ZIP.
+2. No VS Code, use Arquivo > Abrir Pasta... e escolha a pasta hydra_site.
+3. Abra index.html no navegador. Se tiver a extensão Live Server, clique com o botão direito em index.html e escolha Open with Live Server.
+
+ANTES DE PUBLICAR
+- Confira se o número do WhatsApp, o e-mail, o Instagram e os preços dos planos estão corretos e autorizados.
+- O site carrega as fontes Bricolage Grotesque e DM Sans do Google Fonts; para isso, precisa de internet.
+- Esta versão é estática: não possui painel administrativo, banco de dados nem sistema de login.
